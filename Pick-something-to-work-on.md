@@ -1,5 +1,32 @@
 # Pick something to work on
 
+[Unassigned first issues](https://github.com/debrajrout/sutra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22) · [All help wanted](https://github.com/debrajrout/sutra/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3A%22help+wanted%22) · [Project](https://github.com/users/debrajrout/projects/4)
+
+Check the latest comments and assignee on GitHub. Someone may have started since this page was written. Leave a short note describing the part you want to take.
+
+## Where your skills fit
+
+| If you know | Try this | Local setup |
+| --- | --- | --- |
+| Markdown | [Map the four Go modules](https://github.com/debrajrout/sutra/issues/19) | Git and Python |
+| JavaScript | [Check countdown rounding](https://github.com/debrajrout/sutra/issues/69) | Recent Node 22 or 24 |
+| Python | [Test a damaged dashboard log](https://github.com/debrajrout/sutra/issues/70) | Python 3.11+, temporary files |
+| Go | [Test history comparison exit codes](https://github.com/debrajrout/sutra/issues/71) | Go 1.26+ |
+| React and accessibility | [Make long IDs readable with a keyboard](https://github.com/debrajrout/sutra/issues/73) | Console development environment |
+| Go and HTTP | [Handle webhook redirects](https://github.com/debrajrout/sutra/issues/74) | Go and two local HTTP test servers |
+
+## Follow a milestone
+
+Milestones group related work. They carry no release deadline. Open a milestone to see its current issues and progress.
+
+| Area | A path through the work |
+| --- | --- |
+| [Getting started and examples](https://github.com/debrajrout/sutra/milestone/1) | Try a demo, improve its README or extend [the review example](https://github.com/debrajrout/sutra/issues/72). |
+| [Reliability and recovery](https://github.com/debrajrout/sutra/milestone/2) | Start with fixture tests before attempting a [mixed-version upgrade](https://github.com/debrajrout/sutra/issues/68). |
+| [Console and developer tools](https://github.com/debrajrout/sutra/milestone/3) | Work on [CLI help](https://github.com/debrajrout/sutra/issues/58), MCP inspection or the workflow detail screen. |
+| [Language support and APIs](https://github.com/debrajrout/sutra/milestone/4) | Compare [HTTP contracts](https://github.com/debrajrout/sutra/issues/30) before writing a client. |
+| [Installation and operations](https://github.com/debrajrout/sutra/milestone/5) | Test [alert behavior](https://github.com/debrajrout/sutra/issues/65), Helm installs or multi-architecture packaging. |
+
 ## By level
 
 | Level | What to expect |
