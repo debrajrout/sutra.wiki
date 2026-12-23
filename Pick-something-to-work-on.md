@@ -4,6 +4,14 @@
 
 Check the latest comments and assignee on GitHub. Someone may have started since this page was written. Leave a short note describing the part you want to take.
 
+## How the roadmap works
+
+- [By milestone](https://github.com/users/debrajrout/projects/4/views/1) groups issues by area. Use labels to match a language and difficulty.
+- [Good first issues](https://github.com/users/debrajrout/projects/4/views/2) shows open starter tasks without an assignee.
+- [Work in progress](https://github.com/users/debrajrout/projects/4/views/3) shows the status board. Check the issue conversation for the latest handoff or review request.
+
+New open issues enter the project automatically. An issue can appear before it has a milestone or difficulty label.
+
 ## Where your skills fit
 
 | If you know | Try this | Local setup |
