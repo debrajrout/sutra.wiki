@@ -48,7 +48,7 @@ Milestones group related work. They carry no release deadline. Open a milestone 
 | --- | --- |
 | [Getting started and examples](https://github.com/debrajrout/sutra/milestone/1) | Try a demo, improve its README or extend [the review example](https://github.com/debrajrout/sutra/issues/72). |
 | [Reliability and recovery](https://github.com/debrajrout/sutra/milestone/2) | Start with fixture tests before attempting a [mixed-version upgrade](https://github.com/debrajrout/sutra/issues/68). |
-| [Console and developer tools](https://github.com/debrajrout/sutra/milestone/3) | Work on [CLI help](https://github.com/debrajrout/sutra/issues/58), MCP inspection or the workflow detail screen. |
+| [Console and developer tools](https://github.com/debrajrout/sutra/milestone/3) | Work on [workflow CLI commands](https://github.com/debrajrout/sutra/issues/29), MCP inspection or the workflow detail screen. |
 | [Language support and APIs](https://github.com/debrajrout/sutra/milestone/4) | Compare [HTTP contracts](https://github.com/debrajrout/sutra/issues/30) before writing a client. |
 | [Installation and operations](https://github.com/debrajrout/sutra/milestone/5) | Test [alert behavior](https://github.com/debrajrout/sutra/issues/65), Helm installs or multi-architecture packaging. |
 
