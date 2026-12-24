@@ -12,6 +12,23 @@ Check the latest comments and assignee on GitHub. Someone may have started since
 
 New open issues enter the project automatically. An issue can appear before it has a milestone or difficulty label.
 
+## Choose by setup
+
+**No server needed.** Pick a small test that runs entirely on your machine. The issue links to the code and gives a command to check your change.
+
+| Tools you have | Task | What you will learn |
+| --- | --- | --- |
+| Go | [Map SDK errors to HTTP responses](https://github.com/debrajrout/sutra/issues/78) | Exercise a handler with an in-memory response recorder. |
+| Go | [Check the sticky timeout limits](https://github.com/debrajrout/sutra/issues/79) | Test exact boundaries without a PostgreSQL connection. |
+| Node 24 | [Distinguish blank input from JSON null](https://github.com/debrajrout/sutra/issues/80) | Preserve valid values such as false and zero. |
+| Python 3.11+ | [Read back a dashboard CSV](https://github.com/debrajrout/sutra/issues/81) | Check column order and rates with the standard library. |
+
+**Have a local demo?** Try the [Windows PowerShell walkthrough](https://github.com/debrajrout/sutra/issues/82). If you use Kubernetes, [validate Helm values](https://github.com/debrajrout/sutra/issues/83) locally without a cluster.
+
+**Prefer debugging?** Reproduce the [nested Markdown fence bug](https://github.com/debrajrout/sutra/issues/84) or help make the [recovery illustration portable](https://github.com/debrajrout/sutra/issues/85). If you work with PostgreSQL and Go, [investigate the usage counters after restart](https://github.com/debrajrout/sutra/issues/77).
+
+Browse unassigned first issues by label ? [go](https://github.com/debrajrout/sutra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+label%3Ago) ? [typescript](https://github.com/debrajrout/sutra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+label%3Atypescript) ? [python](https://github.com/debrajrout/sutra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+label%3Apython) ? [documentation](https://github.com/debrajrout/sutra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+label%3Adocumentation)
+
 ## Where your skills fit
 
 | If you know | Try this | Local setup |
